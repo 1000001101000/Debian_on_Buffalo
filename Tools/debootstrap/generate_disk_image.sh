@@ -270,9 +270,9 @@ chmod +x "$target/etc/initramfs/post-update.d/0-install_shim"
 echo "configuring flash-kernel" | tee -a "$log"
 #mkdir -p "$target/usr/share/flash-kernel/db/"
 #mkdir -p "$target/etc/flash-kernel/dtbs/"
-gh_download_chroot "Tools/0-buffalo_devices.db" "/usr/share/flash-kernel/db/0-buffalo_devices.db"
+gh_download_chroot "Tools/0-buffalo_devices.db" "/etc/flash-kernel/db" ##looks like this is the proper place to have it take precedence.
 echo yes > "$target/etc/flash-kernel/ignore-efi"
-sed -i '/^Kernel-Flavors:/d' "$target/usr/share/flash-kernel/db/0-buffalo_devices.db" ##why/how have I not commited this change to the repo yet?
+sed -i 's/^Kernel-Flavors:.*/Kernel-Flavors: any/g' "$target/etc/flash-kernel/db" ##removing entries instead of replacing allows all.db entry to take over if present
 echo "$machine" > "$target/etc/flash-kernel/machine"
 
 ##initrd hooks/config for sure.
@@ -563,6 +563,8 @@ echo "MODULES=dep" > "$target/etc/initramfs-tools/conf.d/modules"
 ##set inode size for older devices that require older inode format
 bootflag=""
 [ "$arch" == "armel" ] && bootflag="-I 128"
+
+chroot "$target" /bin/bash -c "ls -l /boot" >>"$log" 2>&1
 
 echo "writing boot filesystem"
 chroot "$target" /bin/bash -c "mkfs.ext3 -F $bootflag -U $bootID -d /boot -E offset=$((sectorsz*bootstart)) $image_name ${boot_size}M" >>"$log" 2>&1
