@@ -36,6 +36,25 @@ Description: Linux kernel headers for 6.1.192 on armel
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.1.194
+Source: linux-upstream
+Version: 6.1.194-55
+Architecture: armel
+Maintainer: root <root@cf0899e1e96a>
+Installed-Size: 50218
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.1.194_6.1.194-55_armel.deb
+Size: 8444384
+SHA256: 73334cc988f20792e25354d9d50225435a7f57dbd6ae9737d5257cb9c415cbad
+SHA1: ea7f313ef1fc62207643caa86e85fa3b2aed8a12
+MD5sum: 91b9af98c90fc8625633eca890b8dfcd
+Description: Linux kernel headers for 6.1.194 on armel
+ This package provides kernel header files for 6.1.194 on armel
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-image-6.1.190
 Source: linux-upstream
 Version: 6.1.190-51
@@ -72,38 +91,56 @@ Description: Linux kernel, version 6.1.192
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.1.192.
 
-Package: linux-image-marvell-buffalo
-Version: 6.1.192-54
+Package: linux-image-6.1.194
+Source: linux-upstream
+Version: 6.1.194-55
 Architecture: armel
-Maintainer: Equivs Dummy Package Generator <root@05c3c62b1f84>
+Maintainer: root <root@cf0899e1e96a>
+Installed-Size: 111331
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.1.194_6.1.194-55_armel.deb
+Size: 26990228
+SHA256: a78fe7de7805c191ce8e07749f6d6b4660f3ee2d2f2e77531d1c5cc6ddac8023
+SHA1: 9ed01d270ca2de2903f08fec8b50e76fd8f155a8
+MD5sum: fd2f81ff6589e4e9fa61df0969f4607e
+Description: Linux kernel, version 6.1.194
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.1.194.
+
+Package: linux-image-marvell-buffalo
+Version: 6.1.194-55
+Architecture: armel
+Maintainer: Equivs Dummy Package Generator <root@cf0899e1e96a>
 Installed-Size: 9
-Depends: linux-image-6.1.192 (= 6.1.192-54), linux-headers-6.1.192 (= 6.1.192-54), linux-libc-dev (= 6.1.192-54)
+Depends: linux-image-6.1.194 (= 6.1.194-55), linux-headers-6.1.194 (= 6.1.194-55), linux-libc-dev (= 6.1.194-55)
 Multi-Arch: foreign
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-image-marvell-buffalo/linux-image-marvell-buffalo_6.1.192-54_armel.deb
-Size: 2284
-SHA256: 560e605a4e65cefc05d69e6c9fdfa69e435962e6c55c37ea96bc3760d3537c9f
-SHA1: 55ed65bc21fcc2374945d11711e382504ad9bedc
-MD5sum: 9a54fea8304d2db56f1215791aff4155
+Filename: pool/main/l/linux-image-marvell-buffalo/linux-image-marvell-buffalo_6.1.194-55_armel.deb
+Size: 2292
+SHA256: 34c3b6a653412b8d6690c2280b5ece282b2a596013c62bd169434ea09e4ab08e
+SHA1: 2183b122f5eb38acb1d8189ca737f121a6724d2e
+MD5sum: 57e39e7f81ead9c057295fcd22b64fcc
 Description: linux-image metapackage for armel devices with tweaks for terastation support
 
 Package: linux-libc-dev
 Source: linux-upstream
-Version: 6.1.192-54
+Version: 6.1.194-55
 Architecture: armel
-Maintainer: root <root@05c3c62b1f84>
-Installed-Size: 6450
+Maintainer: root <root@cf0899e1e96a>
+Installed-Size: 6451
 Provides: linux-kernel-headers
 Multi-Arch: same
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: devel
-Filename: pool/main/l/linux-upstream/linux-libc-dev_6.1.192-54_armel.deb
-Size: 1238976
-SHA256: 5b8098393188988303e574021c6d78d7e421997478b254ccc596c68f2d72da1f
-SHA1: c98ebd73847258f4f9a37b5997e2fc214707ea96
-MD5sum: f5a0ad7742a05712572d8c07f201d86e
+Filename: pool/main/l/linux-upstream/linux-libc-dev_6.1.194-55_armel.deb
+Size: 1238816
+SHA256: f3e1608aafb53fed8e98a931bd6817e074069cf2fe67187e99dfcc9f8517e1ce
+SHA1: b45742cf94aa01a286dcdc7cc205432ebfd9bbda
+MD5sum: 866bc898ebb4423305dfd2758056205b
 Description: Linux support headers for userspace development
  This package provides userspaces headers from the Linux kernel.  These headers
  are used by the installed headers for GNU glibc and other system libraries.
