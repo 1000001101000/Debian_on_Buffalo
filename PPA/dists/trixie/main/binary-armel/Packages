@@ -112,6 +112,25 @@ Description: Linux kernel headers for 6.12.121 on armel
  .
  This is useful for people who need to build external modules
 
+Package: linux-headers-6.12.122
+Source: linux-upstream
+Version: 6.12.122-30
+Architecture: armel
+Maintainer: root <root@e73783c10d73>
+Installed-Size: 49450
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-headers-6.12.122_6.12.122-30_armel.deb
+Size: 8305056
+SHA256: d0e8038d7a9e9c5ec2a5dbe1b2685038792b1ae5ff54ddbd5a45983c42aa9175
+SHA1: 066f0c19a8b271060c29500f56adfcbf4bcbbe8b
+MD5sum: d602e2c71f4e619e5d0d74ca812af724
+Description: Linux kernel headers for 6.12.122 on armel
+ This package provides kernel header files for 6.12.122 on armel
+ .
+ This is useful for people who need to build external modules
+
 Package: linux-image-6.12.113
 Source: linux-upstream
 Version: 6.12.113-24
@@ -220,38 +239,56 @@ Description: Linux kernel, version 6.12.121
  This package contains the Linux kernel, modules and corresponding other
  files, version: 6.12.121.
 
-Package: linux-image-marvell-buffalo
-Version: 6.12.121-29
+Package: linux-image-6.12.122
+Source: linux-upstream
+Version: 6.12.122-30
 Architecture: armel
-Maintainer: Equivs Dummy Package Generator <root@69e086e21bc6>
+Maintainer: root <root@e73783c10d73>
+Installed-Size: 14652
+Homepage: https://www.kernel.org/
+Priority: optional
+Section: kernel
+Filename: pool/main/l/linux-upstream/linux-image-6.12.122_6.12.122-30_armel.deb
+Size: 7207456
+SHA256: b315c2181417f60332949f13d9a97346b36899a498af8efeda52702cef637bd7
+SHA1: 2a3a491a4ad7516c017c57a861f1d10a2fc58730
+MD5sum: dfd8ab88377498bbdaa07ca4f6b99265
+Description: Linux kernel, version 6.12.122
+ This package contains the Linux kernel, modules and corresponding other
+ files, version: 6.12.122.
+
+Package: linux-image-marvell-buffalo
+Version: 6.12.122-30
+Architecture: armel
+Maintainer: Equivs Dummy Package Generator <root@e73783c10d73>
 Installed-Size: 9
-Depends: linux-image-6.12.121 (= 6.12.121-29), linux-headers-6.12.121 (= 6.12.121-29), linux-libc-dev (= 6.12.121-29)
+Depends: linux-image-6.12.122 (= 6.12.122-30), linux-headers-6.12.122 (= 6.12.122-30), linux-libc-dev (= 6.12.122-30)
 Multi-Arch: foreign
 Priority: optional
 Section: misc
-Filename: pool/main/l/linux-image-marvell-buffalo/linux-image-marvell-buffalo_6.12.121-29_armel.deb
-Size: 2296
-SHA256: 294bfed60b1aeefdd3fda8294bdd75631b97f9f8ee9a1c0a1f13044490c34cbb
-SHA1: b343ab499b466c06d1bbde9b94bc0bfb358819f0
-MD5sum: 067a8e6548dc97f028487afb3d58202b
+Filename: pool/main/l/linux-image-marvell-buffalo/linux-image-marvell-buffalo_6.12.122-30_armel.deb
+Size: 2288
+SHA256: 5377a1e04bb1d9b6dc397844ffef03bfccf85c97d0d36cf052ad7384f6eac419
+SHA1: 27ce134913bc9f5a231492b3b4985a81960ca09c
+MD5sum: b09857c362b15a959356fc658d88a986
 Description: linux-image metapackage for armel devices with tweaks for terastation support
 
 Package: linux-libc-dev
 Source: linux-upstream
-Version: 6.12.121-29
+Version: 6.12.122-30
 Architecture: armel
-Maintainer: root <root@69e086e21bc6>
+Maintainer: root <root@e73783c10d73>
 Installed-Size: 7016
 Provides: linux-kernel-headers
 Multi-Arch: same
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: devel
-Filename: pool/main/l/linux-upstream/linux-libc-dev_6.12.121-29_armel.deb
-Size: 1358276
-SHA256: 5cbc2741f974476ac6df020ada3149fe17acd2d792db59e2cba5b71b3878505d
-SHA1: 951369fbdc8abce81a8a585310f4db60ac7a5c89
-MD5sum: 456b6780d7050eb0778cf2fbc33d9b73
+Filename: pool/main/l/linux-upstream/linux-libc-dev_6.12.122-30_armel.deb
+Size: 1358516
+SHA256: dd021df2fd4119f95a57f37aa621b5f5384e308d4e2c484719ee2f6834d228db
+SHA1: 2946ccbe0f11b701b423d10b0ca586e416e69b0d
+MD5sum: 567ada63c13c9a6efc3fdc23dc793ded
 Description: Linux support headers for userspace development
  This package provides userspaces headers from the Linux kernel.  These headers
  are used by the installed headers for GNU glibc and other system libraries.

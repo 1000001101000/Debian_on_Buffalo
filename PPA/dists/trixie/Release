@@ -2,19 +2,19 @@ Origin: 1000001101000
 Label: Armel kernel for Buffalo devices
 Suite: trixie
 Codename: trixie
-Date: Tue, 08 Dec 2026 10:17:29 UTC
+Date: Thu, 17 Dec 2026 10:17:41 UTC
 Architectures: armel
 Components: main
 Description: Armel kernel for Buffalo devices without PCI
 MD5Sum:
- 9a25aa1871a98c6cd66817b2f23ef10a 9164 main/binary-armel/Packages
- b4cdd9235afe04368f976b29a9e52095 2336 main/binary-armel/Packages.gz
+ b7a5e3c7c3afc71b196e1e4aa62864f8 10454 main/binary-armel/Packages
+ 2e1c0dfb820d1767bd2df314a48dbcab 2579 main/binary-armel/Packages.gz
  d561b33c1fbb33122b5d41e4f3f243a1 172 main/binary-armel/Release
 SHA1:
- fca8e46c0b7e6ab38deff9f5691225aa83219c5d 9164 main/binary-armel/Packages
- 5e69a5f69001ef1cdadd991d74495ae645fbb93d 2336 main/binary-armel/Packages.gz
+ 3b258dd4085b056b9c620f504544b7b93ac6e79e 10454 main/binary-armel/Packages
+ 6282b69b23545ae7d2b35d225c9c4fc29d4f5f3a 2579 main/binary-armel/Packages.gz
  c12201a5a05040518b0ed6d283e3a6fb5c8fa1ce 172 main/binary-armel/Release
 SHA256:
- 00a327d67b67ee9137f757a676e088e5a391c1855d546818a46194109ae701de 9164 main/binary-armel/Packages
- c3ad5521c4059f064a4065ce40075ebe88b93df01d3abd4e4c02adcf50f2edd4 2336 main/binary-armel/Packages.gz
+ aeedb0fd2b450bc628a83c45321daf69c7332f1a4dfef64b0bd5bde2135b05ed 10454 main/binary-armel/Packages
+ e07b6f0fadc5dbea8d080870aa114dbcd24680ddee2380e8d0f0e0f400a5e897 2579 main/binary-armel/Packages.gz
  b1b0aae9daf7089fd93a2473e15a30ee46426699ff85a7822e9240577af9f4ed 172 main/binary-armel/Release
