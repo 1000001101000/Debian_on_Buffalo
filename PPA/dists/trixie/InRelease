@@ -5,33 +5,33 @@ Origin: 1000001101000
 Label: Armel kernel for Buffalo devices
 Suite: trixie
 Codename: trixie
-Date: Thu, 31 Dec 2026 10:17:29 UTC
+Date: Fri, 01 Jan 2027 10:17:41 UTC
 Architectures: armel
 Components: main
 Description: Armel kernel for Buffalo devices without PCI
 MD5Sum:
- 712ea129a35c5f2d1714b0c8ad789b7a 11744 main/binary-armel/Packages
- 6a7697d44a770f20a052ecac5191d952 2825 main/binary-armel/Packages.gz
+ 4119087736e0eb219e09204f304ae448 13034 main/binary-armel/Packages
+ 60a9248d16ab6c1ecc37857b0dd85b69 3069 main/binary-armel/Packages.gz
  d561b33c1fbb33122b5d41e4f3f243a1 172 main/binary-armel/Release
 SHA1:
- 8214b244e3467681debc5d64b9a244dcad6530d5 11744 main/binary-armel/Packages
- 436de210afb69ca55f4b4983f3b2332cc6a6d598 2825 main/binary-armel/Packages.gz
+ 1f4d113d0a04c87129ed238d67eee5db7d9857f1 13034 main/binary-armel/Packages
+ 4090ebb1b8d043dc75424965649d1b814b900c50 3069 main/binary-armel/Packages.gz
  c12201a5a05040518b0ed6d283e3a6fb5c8fa1ce 172 main/binary-armel/Release
 SHA256:
- 7c2f051877b25b03f7182fb84e6c9e827cf42319bce61bb1de10118d9adaec72 11744 main/binary-armel/Packages
- 7a612f534ec4508ddcf91c68f4107ebe3cb120d656db993ea5511b6a430eaf7d 2825 main/binary-armel/Packages.gz
+ 8ff08981046895e45ecbb8d04125bae727bec7c26509743170357279974c46d9 13034 main/binary-armel/Packages
+ 34b73b2db08f846e7783ec336ee566449e824d62fef7801c747a56fa01e88b53 3069 main/binary-armel/Packages.gz
  b1b0aae9daf7089fd93a2473e15a30ee46426699ff85a7822e9240577af9f4ed 172 main/binary-armel/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCgAdFiEE0X19meNpfR8B5BxUi1xOXH3MhYMFAms2K7kACgkQi1xOXH3M
-hYME5wv/aOVaDykJh2oIvj9cPov76sazGOwR4f0N4088g0i4yABcBaXQLd8iYcc1
-DQ2IGrMQ28nO3/2s3IWCSQ1zBXqRriqdZLM4pf99WSTr0khaJC7WIXScGC9SEMZF
-2ihijpyAU3eX/h/2oYIaF3vaa53HbZqvAq24Hbpv9ou14ogI/H027rM+GLNRPyJO
-TWUQeKhWGeYn4qB7yi0wvbOqw3PhXE9rxYuJ9Y2Tz8ENpYjfOyT92SQOfwZZrxkZ
-O01X/Np0xaW7eHfJJICJwK6p+kKy93H9PPbvoncOybceSTFYeC2mGGddm3uHgQB4
-E9ygDUcoIdSF9NIk/RIhw0k0QOTbE3chAvBjjR5vlDdxwO1ZaOpKYq64/sxfkEm6
-uWlYZkwOLT6bjV+/gBxqdBnqLV4UZ3EKL9JfDxnkEhdDIGhNx3RTt+aV+AkUcyMt
-R7fL6TOEAoqT7dfR86r1LP7vIMewND59wWzJAQXw19qis41z2psZpB5p8F2v/Io8
-oj0+OIZi
-=4Del
+iQGzBAEBCgAdFiEE0X19meNpfR8B5BxUi1xOXH3MhYMFAms3fUUACgkQi1xOXH3M
+hYOaWAv8DfYknCzXU3kJ/H3oAIlllVuYuybiPLG+rqCH7kqLUhwfRQzdOMOX77Mi
+4ZyAPI+W1DnCeYuYm9Jm1JzPm6J2uZhPYz/oOd2S+jRwvgJjM7l0tJVe6sWOJfOz
+9kx2VM0XGC3uxTTH3DeqB47MRiAE/bihJE3YlyNSidohXb7juPkpQfF0Ssf6QhXS
+UASJOkm6lgRWFOb6Pkx9buTnvzNyRxd71Vv5qrlrBkUNyaQfdLVFki9qke1K+CL7
+D0Ilbw/9AC6nUWsEHF6rml06C+w/u3jAUl0TbAWMl61sH9NcdLW1hXWizEizRt9D
+msMFYetpuiz53ZEpxuJcBuJteasuEG9GhTaCFKo1hPaJT7jOhPtqmvmHF8zQES69
+6oHRmhvMpiVKr0h4B987N1nWs/HRNJxyjGn8sj40IyDmD+pZJyuOTgkcsStXitNd
+G1ldLBkLfZ+oTmno2xoCr5meKiLAGeTVPyJ64k3Dfw6qll4l2TbCOVN5O36Yambv
+h7GgtpNp
+=b4e6
 -----END PGP SIGNATURE-----
